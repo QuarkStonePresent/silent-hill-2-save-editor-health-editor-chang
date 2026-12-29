@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quarkstonepresent.github.io/silent-hill-2-save-editor-health-editor-chang/sitemap.xml
